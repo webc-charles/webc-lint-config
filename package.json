@@ -1,17 +1,19 @@
 {
   "name": "@webc-charles/lint-config",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Shared linting configuration for webc projects",
   "main": "index.js",
   "exports": {
     "./prettier": "./prettier.js",
     "./stylelint": "./stylelint.js",
-    "./eslint": "./eslint.js"
+    "./eslint": "./eslint.js",
+    "./vscode": "./vscode.json"
   },
   "files": [
     "prettier.js",
     "stylelint.js",
-    "eslint.js"
+    "eslint.js",
+    "vscode.json"
   ],
   "keywords": [
     "eslint",
