@@ -1,15 +1,17 @@
 {
   "name": "@webc-charles/lint-config",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shared linting configuration for webc projects",
   "main": "index.js",
   "exports": {
     "./prettier": "./prettier.js",
-    "./stylelint": "./stylelint.js"
+    "./stylelint": "./stylelint.js",
+    "./eslint": "./eslint.js"
   },
   "files": [
     "prettier.js",
-    "stylelint.js"
+    "stylelint.js",
+    "eslint.js"
   ],
   "keywords": [
     "eslint",
@@ -27,6 +29,7 @@
     "url": "git+https://github.com/webc-charles/webc-lint-config.git"
   },
   "peerDependencies": {
+    "eslint": ">=8.0.0",
     "prettier": ">=3.0.0",
     "@trivago/prettier-plugin-sort-imports": ">=4.0.0",
     "stylelint": ">=16.0.0",
