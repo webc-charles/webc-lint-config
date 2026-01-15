@@ -9,5 +9,6 @@ module.exports = {
     ],
     'modules-newlines/import-declaration-newline': 'error',
     'modules-newlines/export-declaration-newline': 'error',
+    indent: ['error', 2, { ImportDeclaration: 1 }],
   },
 }
