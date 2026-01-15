@@ -1,6 +1,6 @@
 {
   "name": "@webc-charles/lint-config",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Shared linting configuration for webc projects",
   "main": "index.js",
   "exports": {
@@ -30,6 +30,7 @@
   },
   "peerDependencies": {
     "eslint": ">=8.0.0",
+    "eslint-plugin-modules-newlines": ">=0.0.6",
     "prettier": ">=3.0.0",
     "@trivago/prettier-plugin-sort-imports": ">=4.0.0",
     "stylelint": ">=16.0.0",

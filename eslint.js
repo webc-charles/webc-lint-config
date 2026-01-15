@@ -7,5 +7,7 @@ module.exports = {
         ExportDeclaration: { multiline: true, minProperties: 2 },
       },
     ],
+    'modules-newlines/import-declaration-newline': 'error',
+    'modules-newlines/export-declaration-newline': 'error',
   },
 }

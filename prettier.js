@@ -30,6 +30,6 @@ module.exports = {
     '^[./]',
     '^.+\\.(s?css)$',
   ],
-  importOrderSeparation: false,
+  importOrderSeparation: true,
   importOrderSortSpecifiers: true,
 }
