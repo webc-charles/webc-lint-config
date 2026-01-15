@@ -1,0 +1,15 @@
+module.exports = {
+  extends: ['stylelint-config-recommended', 'stylelint-config-standard-scss'],
+  plugins: ['stylelint-order'],
+  rules: {
+    'order/properties-alphabetical-order': true,
+    'scss/at-mixin-pattern': null,
+    'selector-class-pattern': null,
+    'selector-pseudo-class-no-unknown': [
+      true,
+      {
+        ignorePseudoClasses: ['global', 'local', 'export'],
+      },
+    ],
+  },
+}
